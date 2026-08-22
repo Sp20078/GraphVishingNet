@@ -1,0 +1,22 @@
+{
+  "node_counts": {
+    "Subscriber": 2000,
+    "Phone": 3964,
+    "Device": 1500,
+    "IP": 800,
+    "URL": 300,
+    "Call": 813683
+  },
+  "edge_counts": {
+    "OWNS": 3964,
+    "USES_DEVICE": 6453,
+    "USES_IP": 4203,
+    "VISITS": 10117,
+    "SOURCE": 813683,
+    "TARGET": 813683
+  },
+  "avg_degree": 4.018507820642702,
+  "max_degree": 540,
+  "phishing_nodes": 29993,
+  "phishing_ratio": 0.036476873737453584
+}
